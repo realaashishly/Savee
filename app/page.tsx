@@ -1,6 +1,6 @@
 import React from 'react';
 import LinksInterface from '@/components/LinksInterface';
-import { getLinks } from './actions';
+
 
 export const metadata = {
     title: 'Link Collection | Supermemory',
